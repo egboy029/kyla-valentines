@@ -579,16 +579,17 @@ export default function Home() {
       </div>
 
       {/* ─── Visitor Counter ─── */}
-      {entered && visitCount !== null && visitCount > 0 && (
+      {entered && visitCount !== null && (
         <span
-          className="fixed bottom-3 left-4 z-10 text-xs subtitle-reveal"
+          className="fixed bottom-4 left-4 z-10 text-sm subtitle-reveal"
           style={{
-            animationDelay: "7s",
-            color: "rgba(255, 255, 255, 0.7)",
+            animationDelay: "3s",
+            color: "rgba(255, 255, 255, 0.85)",
             fontFamily: "var(--font-playfair), serif",
+            letterSpacing: "0.05em",
           }}
         >
-          {visitCount}
+          visits: {visitCount}
         </span>
       )}
     </main>
