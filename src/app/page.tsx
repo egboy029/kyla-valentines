@@ -584,7 +584,7 @@ export default function Home() {
           className="fixed bottom-3 left-4 z-10 text-xs subtitle-reveal"
           style={{
             animationDelay: "7s",
-            color: "rgba(160, 120, 90, 0.35)",
+            color: "rgba(255, 255, 255, 0.7)",
             fontFamily: "var(--font-playfair), serif",
           }}
         >
